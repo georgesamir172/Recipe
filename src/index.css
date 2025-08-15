@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@plugin "daisyui";
+.f-pacifico {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+.f-cursive {
+  font-family: "Edu NSW ACT Cursive", cursive;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+.bg-color{
+  background-color: #F4F2EE;
+}
+.tabs-box{
+  box-shadow: none;
+}
+.tabs-box .tab {
+    border-radius:50px;
+    /* border-style: none; */
+    /* border-gray-400 border-2 */
+    border :1px solid #9ca3af;
+}
+.tabs-box {
+    > :is(.tab-active, [aria-selected="true"]):not(.tab-disabled, [disabled]), > :is(input:checked), > :is(label:has(:checked)) {
+    background-color: black;
+    color:white;
+    box-shadow: 0 1px oklch(100% 0 0 / calc(var(--depth) * 0.1)) inset, 0 1px 1px -1px var(--color-neutral), 0 1px 6px -4px var(--color-neutral);
+    }
+}
+.btn-secondary {
+    --btn-color:transparent ;
+    --btn-fg: var(--color-secondary-content);
+}
+
+
